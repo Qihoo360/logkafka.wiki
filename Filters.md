@@ -1,5 +1,3 @@
-### <a name="Filter"></a>Filter
-
 #### <a name="Regex Filter"></a>Regex Filter
 
   We currently support regular expression filter. You can add **regex\_filter\_pattern** through kafka-manager or php script. The default pattern value is "", i.e. no filter.
