@@ -1,7 +1,7 @@
-## Regex Filter
+## 正则过滤器
 
-  We currently support regular expression filter. You can add **regex\_filter\_pattern** through kafka-manager or php script. The default pattern value is "", i.e. no filter.
+  目前，我们支持正则表达式过滤器。可以通过命令行工具或kafka-manager添加**regex\_filter\_pattern**，默认值为空，即，无过滤器。
 
-  The regular expression pattern conforms to PCRE2.
+  正则表达式遵循PCRE2。
 
-  The dropped messages will be recorded as debug level log. If needed, we will add a new property **regex\_filter\_log\_path**, and the corresponding dropped messages will be recorded into **regex\_filter\_log\_path**.
+  被过滤器丢弃的消息会被记录为debug日志。如果需要，我们会增加新的属性**regex\_filter\_log\_path**，丢弃的消息会记录到其对应的文件中。
