@@ -1,4 +1,4 @@
-#### <a name="Log Path Pattern"></a>Log Path Pattern
+## Log Path Pattern
 
 * log path without timeformat
   
