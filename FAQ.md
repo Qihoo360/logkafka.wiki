@@ -13,9 +13,9 @@
   假设当前时间是2015.01.01.03，logkafka正在收集文件f1，f2，f3还未被收集。
 
   ```
-    f1: /usr/local/logkafka/systest/src/logkafka_test.2015.01.01.01 (Collecting)
-    f2: /usr/local/logkafka/systest/src/logkafka_test.2015.01.01.02 (Uncollected)
-    f3: /usr/local/logkafka/systest/src/logkafka_test.2015.01.01.03 (Uncollected)
+  f1: /usr/local/logkafka/systest/src/logkafka_test.2015.01.01.01 (Collecting)
+  f2: /usr/local/logkafka/systest/src/logkafka_test.2015.01.01.02 (Uncollected)
+  f3: /usr/local/logkafka/systest/src/logkafka_test.2015.01.01.03 (Uncollected)
   ```
 
   现在删除f1和f2，那么f2的消息会丢失。
