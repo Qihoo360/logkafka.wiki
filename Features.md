@@ -1,5 +1,3 @@
-## Features
-
 ### <a name="Filter"></a>Filter
 
 #### <a name="Regex Filter"></a>Regex Filter
