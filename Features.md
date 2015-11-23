@@ -1,4 +1,4 @@
-### <a name="Filter"></a>[[过滤器|]]
+[过滤器](过滤器）
 
 #### <a name="Regex Filter"></a>正则过滤器
 
