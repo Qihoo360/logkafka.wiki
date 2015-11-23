@@ -11,12 +11,12 @@ logkafka是一个日志收集代理，可以按行收集日志文件并发送到
 ## 特性
 
 * 通过zookeeper来管理日志收集相关配置
-* 支持[包含时间格式的日志路径](docs/Features.md#Log Path Pattern)
+* 支持[[包含时间格式的日志路径|Log]]
 * 日志文件轮转
 * 批量发送
 * 压缩 (none, gzip, snappy)
-* [消息正则过滤器](docs/Features.md#Regex Filter)
-* [用户自定义监控](docs/Features.md#Monitor)
+* [[消息正则过滤器|Filter]]
+* [[用户自定义监控|Monitor]]
 
 ## 与其他日志聚合&监控工具的区别
 与**flume**, **fluentd**, **logstash**区别：
