@@ -35,5 +35,5 @@ logkafka是一个日志收集代理，可以按行收集日志文件并发送到
 
 ## 使用
 
-此部分大部分为命令，所以请参考英文文档。
+此部分大部分为命令，所以请参考[英文文档](https://github.com/Qihoo360/logkafka#users-of-logkafka)。
   
