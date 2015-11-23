@@ -1,6 +1,6 @@
-## Log Path Pattern
+## 日志路径模式
 
-* log path without timeformat
+* **不包含**时间格式
   
   e.g. `/usr/local/logkafka/systest/src/logkafka_test`
 
@@ -8,7 +8,7 @@
   
   For reliability, add another config for `/usr/local/logkafka/systest/src/logkafka_test.bak`.
   
-* log path with timeformat
+* **包含**时间格式
 
   e.g. 
   
