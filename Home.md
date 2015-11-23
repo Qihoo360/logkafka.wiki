@@ -25,7 +25,7 @@ logkafka是一个日志收集代理，可以按行收集日志文件并发送到
 
   flume, fluentd, logstash需要在日志所在机器添加日志收集配置项，并在本地启动服务，用于管理日志配置项和状态。
   
-  logkafka将日志收集配置和收集状态保存在zookeeper节点中: 监控相应的节点，当配置变动时，logkafka会自动拉取最新的日志配置项；logkafka会将所收集文件内的当前偏移记录在本地文件中，并定期将收集的状态信息上传到zookeeper。
+  logkafka将日志收集配置和收集状态保存在zookeeper节点中：logkafka监控相应的节点，当配置变动时，logkafka会自动拉取最新的日志配置项；logkafka会将所收集文件内的当前偏移记录在本地文件中，并定期将收集的状态信息上传到zookeeper。
 
 * 日志收集的顺序性
 
