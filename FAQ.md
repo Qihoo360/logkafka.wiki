@@ -7,7 +7,6 @@
     我们使用librdkafka作为消息发送的客户端，librdkafka只提供了*async*接口，并将消息保存在内存队列里。如果设置了`message_timeout_ms=0 （默认值）`，librdkafka会一直保持着未发送的消息，直到其发送成功。如果logkafka意外崩溃或被强制退出（如接收到SIGKILL），而此时librdkafka仍然保持了未发送的消息，那么这些消息就会丢失。
 
     解决方法: 可选的解决方法是librdkafka提供[磁盘持久化队列](https://github.com/edenhill/librdkafka/issues/31)，librdkafka正在改进这一点。
-
 2. logkafka还未扫描到日志文件，而日志文件已经被删除
 
     假设当前时间是2015.01.01.03，logkafka正在收集文件f1，f2，f3还未被收集。
