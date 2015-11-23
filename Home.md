@@ -1,4 +1,4 @@
-## logkafka - 收集日志文件并将其内容按行发送到Apache Kafka 0.8
+## logkafka - 用于Apache Kafka的日志收集工具
 
 logkafka是一个日志收集工具，可以按行收集日志文件并发送到kafka 0.8，每行为一条消息。
 
