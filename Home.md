@@ -1,6 +1,6 @@
-## logkafka - Apache Kafka的日志收集工具
+## logkafka - Apache Kafka的日志收集代理
 
-logkafka是一个日志收集工具，可以按行收集日志文件并发送到kafka 0.8，每行为一条消息。
+logkafka是一个日志收集代理，可以按行收集日志文件并发送到kafka 0.8，每行为一条消息。
 
 在生产环境部署之前请查看一下[FAQ](docs/FAQ.md)。
 
