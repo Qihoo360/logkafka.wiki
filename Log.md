@@ -22,7 +22,7 @@
 
 ## 行分隔符
 
-默认的行分隔符是'\n'，当创建或修改日志配置项时，可以通过设置`line_delimiter`修改行分隔符。`line_delimiter`目前只能是ascii字符的十进制数值。
+默认的行分隔符是```\n```，当创建或修改日志配置项时，可以通过设置`line_delimiter`修改行分隔符。`line_delimiter`目前只能是ascii字符的十进制数值。
 
 请参考[ASCII表](http://www.bluesock.org/~willg/dev/ascii.html)。
 
