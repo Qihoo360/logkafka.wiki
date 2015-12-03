@@ -19,3 +19,11 @@
   ```
   
   可以在日志路径模式中任意一处嵌入时间格式。对于特定的日志路径模式，logkafka将按照时间顺序扫描文件并逐个收集。
+
+## 行分隔符
+
+默认的行分隔符是'\n'，当创建或修改日志配置项时，可以通过设置`line_delimiter`修改行分隔符。`line_delimiter`目前只能是ascii字符的十进制数值。
+
+请参考[ASCII表](http://www.bluesock.org/~willg/dev/ascii.html)。
+
+默认情况下，logkafka在发送消息时，会去除其中的行分隔符，如果想要保留行分隔符，可以设置`remove_delimiter`为`false`。
